@@ -66,16 +66,6 @@ Starting my open-source journey with **Python** projects, contributing to the [F
 | [voxbento](https://github.com/KushalMohith18/voxbento) | Working on **fossasia/voxbento** — an open-source, AI-powered interpretation platform (Python). |
 
 > 🌱 Actively looking for good first issues in Python open-source projects — open to collaboration!
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KushalMohith18&show_icons=true&theme=tokyonight&hide_border=true" alt="Kushal's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushalMohith18&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
 ---
 
 <p align="center">
