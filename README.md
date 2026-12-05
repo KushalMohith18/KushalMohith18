@@ -1,14 +1,11 @@
-## 👋 Hey There, I'm Kushal Mohith Dangeti
+## 👋 Hi, I'm Kushal Mohith Dangeti
 
 **☁️ DevOps Engineer — CI/CD automation, Kubernetes, Infrastructure as Code, cloud security & observability on AWS**
-
 **💼 DevOps Engineer Intern at NEXTechnologies Labs Pvt. Ltd. (formerly IntelXlabs)**
-
 **🎓 B.Sc. in Computer Science at BITS Pilani**
-
 **📍 Hyderabad, India**
 
-DevOps Engineer with hands-on experience building automated security workflows, secure-access infrastructure, and self-hosted monitoring stacks, with a focus on least-privilege design and SOC 2 readiness.
+DevOps Engineer with hands-on experience building automated security workflows, secure-access infrastructure, and self-hosted monitoring stacks — with a focus on least-privilege design and SOC 2 readiness. I'm also an **active open-source contributor**.
 
 ---
 
@@ -38,6 +35,16 @@ DevOps Engineer with hands-on experience building automated security workflows, 
 
 ---
 
+### 🌍 Open Source Contributions
+
+Active open-source contributor, focusing on **Python** projects in the [FOSSASIA](https://github.com/fossasia) community.
+
+- **[voxbento](https://github.com/KushalMohith18/voxbento)** — Contributing to `fossasia/voxbento`, an open-source, AI-powered interpretation platform.
+
+> 🌱 Always open to collaboration — actively looking for good first issues in Python open-source projects.
+
+---
+
 ### 🛠️ Tech Stack & Skills
 
 - ☁️ **Cloud:** AWS, GCP
@@ -47,6 +54,13 @@ DevOps Engineer with hands-on experience building automated security workflows, 
 - 🔐 **Security & Access:** Trivy, Semgrep, DefectDojo, Firezone, IAM, SOC 2 Readiness
 - 📊 **Monitoring & Observability:** Prometheus, Grafana, Loki, Tempo, Elasticsearch, Kibana, PagerDuty, Slack Alerting
 - 💻 **Languages & OS:** Python, Shell, Linux
+
+---
+
+### 🎓 Education
+
+- **B.Sc. in Computer Science** — Birla Institute of Technology and Science (BITS), Pilani · Aug 2024 – Present
+- **Advanced Industry-ready Certification in Full-Stack Development & DevOps** — NxtWave Institute of Advanced Technologies, Hyderabad · Aug 2024 – Present
 
 ---
 
