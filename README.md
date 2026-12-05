@@ -1,8 +1,11 @@
 ## 👋 Hi, I'm Kushal Mohith Dangeti
 
 **☁️ DevOps Engineer — CI/CD automation, Kubernetes, Infrastructure as Code, cloud security & observability on AWS**
+
 **💼 DevOps Engineer Intern at NEXTechnologies Labs Pvt. Ltd. (formerly IntelXlabs)**
+
 **🎓 B.Sc. in Computer Science at BITS Pilani**
+
 **📍 Hyderabad, India**
 
 DevOps Engineer with hands-on experience building automated security workflows, secure-access infrastructure, and self-hosted monitoring stacks — with a focus on least-privilege design and SOC 2 readiness. I'm also an **active open-source contributor**.
