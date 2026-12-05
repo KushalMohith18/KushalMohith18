@@ -1,73 +1,60 @@
-<h1 align="center">Hi 👋, I'm Kushal Mohith</h1>
-<h3 align="center">Cloud & DevOps Engineer — building scalable, automated infrastructure</h3>
+## 👋 Hi, I'm Kushal Mohith Dangeti
 
-<p align="center">
-  <em>Passionate about Cloud Computing and Automation · Learning to build scalable cloud solutions</em>
-</p>
+**☁️ DevOps Engineer — CI/CD automation, Kubernetes, Infrastructure as Code, cloud security & observability on AWS**
+**💼 DevOps Engineer Intern at NEXTechnologies Labs Pvt. Ltd. (formerly IntelXlabs)**
+**🎓 B.Sc. in Computer Science at BITS Pilani**
+**📍 Hyderabad, India**
 
----
-
-### 🚀 About Me
-
-- 🌩️ I focus on **Cloud, DevOps & Platform Engineering** — Kubernetes, CI/CD, observability, and automation.
-- 🔧 I enjoy turning manual workflows into **reliable, automated pipelines**.
-- 🌱 Currently deepening my work with **Kubernetes, Helm, and observability stacks (ELK / PagerDuty / O11y)**.
-- 💬 Ask me about **Docker, Kubernetes, Jenkins, CI/CD, and log/observability systems**.
-- 🌍 Getting started with **open-source contributions in Python** — currently exploring [FOSSASIA](https://github.com/fossasia) projects.
-- 📫 Reach me: [kushalmohith09@gmail.com](mailto:kushalmohith09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kushal-mohith-dangeti/)
+DevOps Engineer with hands-on experience building automated security workflows, secure-access infrastructure, and self-hosted monitoring stacks — with a focus on least-privilege design and SOC 2 readiness.
 
 ---
 
-### 🛠️ Tech Stack
+### 💼 Experience
 
-**Cloud & DevOps**
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Observability**
-
-![Elasticsearch](https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
-
-**Languages & Frameworks**
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+- **DevOps Engineer Intern — NEXTechnologies Labs Pvt. Ltd. (formerly IntelXlabs)** · Nov 2025 – Present
+  - Built an **automated security scanning workflow** bringing Trivy and Semgrep findings into DefectDojo with auto-ticketing — covering CVEs and misconfigurations across infrastructure and code in **10 repositories** with CI/CD workflows.
+  - Architected and deployed **Firezone** (WireGuard tunnels, identity-based least-privilege access, audit logging) to replace a bastion host, securing access to AWS infra (RDS, ElastiCache, EKS) and internal tools (Wazuh, DefectDojo, Grafana, Kafka) for **~30 developers** — supporting **SOC 2 readiness**.
+  - Built a **self-hosted observability stack** (Loki, Grafana, Tempo, Prometheus) with **10+ custom dashboards** and implemented trace/log correlation across Tempo & Loki.
+  - Migrated Kubernetes secrets from ConfigMaps to **External Secrets Operator** backed by AWS Secrets Manager (10s re-sync + automatic pod restarts).
+  - Set up **Slack alerting** for application errors and Kubernetes events; triaged and remediated security findings across AWS and EKS.
 
 ---
 
-### 📌 Featured Projects
+### 🚀 Projects
 
-| Project | What it does |
-| --- | --- |
-| [K8s-With-Helm](https://github.com/KushalMohith18/K8s-With-Helm) | Deploying and managing applications on Kubernetes using Helm charts. |
-| [Log-Retention-System](https://github.com/KushalMohith18/Log-Retention-System) | Automated log retention and lifecycle management. |
-| [Nodejs-ELK](https://github.com/KushalMohith18/Nodejs-ELK) | Node.js app wired into an ELK stack for centralized logging. |
-| [O11y-Stack](https://github.com/KushalMohith18/O11y-Stack) | End-to-end observability stack setup. |
-| [PlaySuper_AirFare](https://github.com/KushalMohith18/PlaySuper_AirFare) | Full-stack TypeScript application. |
+**Cloud, DevOps & Observability**
+- **[Log-Retention-System](https://github.com/KushalMohith18/Log-Retention-System)** — Log retention on Kubernetes with Elasticsearch ILM/SLM and automated AWS S3 snapshot backups (hot → warm → delete lifecycle).
+- **[PagerDuty-MemoryHog](https://github.com/KushalMohith18/PagerDuty-MemoryHog)** — Kubernetes memory monitoring and alerting using Prometheus Operator, Grafana, Alertmanager, and PagerDuty.
+- **[O11y-Stack](https://github.com/KushalMohith18/O11y-Stack)** — Full Kubernetes observability stack: Elasticsearch, Kibana, APM Server, and Metricbeat for traces, metrics, and infra monitoring.
+- **[K8s-With-Helm](https://github.com/KushalMohith18/K8s-With-Helm)** — Monitoring stack (Prometheus + Node Exporter + Grafana) deployed via Helm with auth and persistent storage.
+
+**AI & Full-Stack**
+- **[voice-ai-agent](https://github.com/KushalMohith18/voice-ai-agent)** — "Asha", a production voice AI receptionist that books, reschedules, and cancels clinic appointments over real phone calls (Bolna · FastAPI · Supabase · Twilio).
+- **[TrueBite](https://github.com/KushalMohith18/TrueBite)** — AI food-product health companion (barcode scan + Open Food Facts + AI analysis) — built at the NxtWave × OpenAI National Hackathon.
+- **[ClearDeal](https://github.com/KushalMohith18/ClearDeal)** — B2B billboard-advertising transparency platform with price bands, an immutable negotiation audit trail, and automated GST invoicing.
 
 ---
 
-### 🌍 Open Source Contributions
+### 🛠️ Tech Stack & Skills
 
-Starting my open-source journey with **Python** projects, contributing to the [FOSSASIA](https://github.com/fossasia) community.
+- ☁️ **Cloud:** AWS, GCP
+- 🐳 **Containers & Orchestration:** Docker, Kubernetes, Helm, External Secrets Operator
+- 🔁 **CI/CD & Version Control:** GitHub Actions, Jenkins, Git
+- 🧱 **Infrastructure as Code:** Terraform, YAML
+- 🔐 **Security & Access:** Trivy, Semgrep, DefectDojo, Firezone, IAM, SOC 2 Readiness
+- 📊 **Monitoring & Observability:** Prometheus, Grafana, Loki, Tempo, Elasticsearch, Kibana, PagerDuty, Slack Alerting
+- 💻 **Languages & OS:** Python, Shell, Linux
 
-| Project | Contribution |
-| --- | --- |
-| [voxbento](https://github.com/KushalMohith18/voxbento) | Working on **fossasia/voxbento** — an open-source, AI-powered interpretation platform (Python). |
-
-> 🌱 Actively looking for good first issues in Python open-source projects — open to collaboration!
 ---
 
-<p align="center">
-  <i>⚡ Always learning, always automating.</i>
-</p>
+### 🎓 Education
+
+- **B.Sc. in Computer Science** — Birla Institute of Technology and Science (BITS), Pilani · Aug 2024 – Present
+- **Advanced Industry-ready Certification in Full-Stack Development & DevOps** — NxtWave Institute of Advanced Technologies, Hyderabad · Aug 2024 – Present
+
+---
+
+### 📫 Let's Connect!
+
+- [LinkedIn](https://www.linkedin.com/in/kushal-mohith-dangeti/)
+- [kushalmohith09@gmail.com](mailto:kushalmohith09@gmail.com)
